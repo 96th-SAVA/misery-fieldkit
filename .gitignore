@@ -1,0 +1,8 @@
+# Nothing built here, but keep stray local files out of the repository.
+feed.txt
+*.log
+*.pak
+*.utoc
+*.ucas
+__pycache__/
+*.pyc
