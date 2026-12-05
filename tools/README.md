@@ -1,4 +1,8 @@
-# tools
+# Tools
+
+Part of [MISERY Fieldkit](../README.md). Looking for the mods themselves? → [mods/](../mods/README.md)
+
+**[Download the latest release →](../../../releases?q=tools)** (or just copy the files from this folder — they are plain scripts)
 
 A small part of the scripts used while making the mods. **You do not need any of this to install or play.** It is here for people curious about how the work is done.
 
