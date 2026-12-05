@@ -24,4 +24,4 @@ With this mod the full pool is available from your very first world, and each ti
 
 ---
 
-By **96th_sava** · [CC BY-NC-ND 4.0](../LICENSE) · [official page](https://github.com/96th-SAVA/misery-fieldkit)
+By **96th_sava** · [CC BY-NC 4.0](../LICENSE) · [official page](https://github.com/96th-SAVA/misery-fieldkit)

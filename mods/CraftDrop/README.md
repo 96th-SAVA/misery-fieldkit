@@ -20,4 +20,4 @@ When a crafting station has no room for the item it just made, the item is dropp
 
 ---
 
-By **96th_sava** · [CC BY-NC-ND 4.0](../LICENSE) · [official page](https://github.com/96th-SAVA/misery-fieldkit)
+By **96th_sava** · [CC BY-NC 4.0](../LICENSE) · [official page](https://github.com/96th-SAVA/misery-fieldkit)

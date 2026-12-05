@@ -1,8 +1,7 @@
-# Nothing built here, but keep stray local files out of the repository.
+# The mod files themselves (*_P.pak / .utoc / .ucas) ARE tracked here, inside
+# mods/<Name>/ — they are the product. Only local clutter is ignored.
 feed.txt
 *.log
-*.pak
-*.utoc
-*.ucas
+*.zip
 __pycache__/
 *.pyc

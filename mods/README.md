@@ -21,7 +21,7 @@ Each mod is small and does one thing. You can install one, several, or all of th
 | [NoHitShake](NoHitShake/) | Taking a hit no longer shakes your camera | [→](NoHitShake/README.md) |
 | [WorldGenUnique](WorldGenUnique/) | Every world tile is used at most once, full pool from the start | [→](WorldGenUnique/README.md) |
 
-Each folder above holds that mod's own description in English and Russian. The files themselves are not in this repository — they come with the [release](../../../releases?q=mods).
+Each folder above holds that mod's three files and its own description in English and Russian. For installing, the [release](../../../releases?q=mods) is easier: it comes with the installer and plain-text instructions.
 
 ---
 
@@ -64,4 +64,4 @@ To uninstall, delete those files or use the installer's removal option.
 
 ---
 
-By **96th_sava** · [CC BY-NC-ND 4.0](LICENSE) — credit the author, no commercial use, no republished edits.
+By **96th_sava** · [CC BY-NC 4.0](LICENSE) — credit the author, no commercial use. Modified versions are fine if the credit stays.

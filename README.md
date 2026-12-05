@@ -99,7 +99,9 @@ Downloads live under [Releases](../../releases). The two parts are versioned sep
 | `mods-v…` | The mods: one folder per mod, plus the installer |
 | `tools-v…` | The scripts, as a zip |
 
-Nothing that belongs in a release is kept in this repository — no patch files, no executables.
+Release notes are written in English and Russian. / Заметки к релизам пишутся на английском и русском.
+
+The mod files are also in this repository, under [`mods/`](mods/), if you prefer to grab a single one straight from the tree. The installer is only in the releases — executables are not kept in the repository.
 
 ---
 
@@ -107,7 +109,7 @@ Nothing that belongs in a release is kept in this repository — no patch files,
 
 Created by **96th_sava** ([github.com/96th-SAVA](https://github.com/96th-SAVA)). Автор — **96th_sava**.
 
-**The mods** are published under [CC BY-NC-ND 4.0](mods/LICENSE) — keep the credit, don't sell them, don't republish modified copies as your own. **The tools** are MIT ([tools/LICENSE](tools/LICENSE)) — do what you like with those.
+**The mods** are published under [CC BY-NC 4.0](mods/LICENSE) — keep the credit, don't sell them. **The tools** are MIT ([tools/LICENSE](tools/LICENSE)) — do what you like with those.
 
 In plain words, for the mods:
 
@@ -115,11 +117,15 @@ In plain words, for the mods:
 | --- | --- |
 | ✅ Download, play, share the link to this page | |
 | ✅ Include them in a guide or a video, with credit | |
-| ❌ Re-upload them as your own work | even with the files unchanged |
+| ✅ Change a mod and publish your version | credit 96th_sava as the author of the original, link here, say what you changed |
+| ❌ Present them, or a version of them, as your own work | removing or replacing the author's name is the line |
 | ❌ Sell them, or put them behind a paywall, donation wall, or an ad-locked link | |
-| ❌ Publish an edited version | ask instead — permission is usually easy to get |
+
+Building on this work is welcome. Taking the name off it is not.
 
 Full terms and the Russian wording: **[mods/LICENSE](mods/LICENSE)**.
+
+**Условия, коротко.** Моды — [CC BY-NC 4.0](mods/LICENSE): указывать автора `96th_sava`, не продавать. Изменять и публиковать свою версию можно — с указанием автора оригинала, ссылкой сюда и пометкой, что именно изменено. Нельзя выдавать за свою работу и снимать имя автора. Инструменты — MIT, с ними делайте что хотите. Полный текст на русском — в [mods/LICENSE](mods/LICENSE).
 
 ## Legal and honest
 
